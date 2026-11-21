@@ -517,8 +517,15 @@ body {
   }
 
   .btns {
-    gap: 25px; 
-    margin: 20px 10px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  text-align: center;
+  gap: 40px;
+  padding-left: 0;
+  padding-top: 50px;
+
+  max-width: 300px;
+  margin: 0 auto;
   }
 
   /* --- UPDATED CAROUSEL SYSTEM --- */
@@ -535,6 +542,7 @@ body {
   .product-group {
     min-width: 150px;    
     max-width: 165px;
+    max-height: 260px;
     padding: 12px;       
     border-radius: 12px; 
     gap: 8px;
