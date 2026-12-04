@@ -1,5 +1,5 @@
 // version & powered by
-const SITE_VERSION = '<strong>v0.3.1</strong>'; // Update this version number as needed
+const SITE_VERSION = '<strong>v0.4</strong>'; // Update this version number as needed
 
 // Automatically update every element with the class "version" across the page
 document.addEventListener("DOMContentLoaded", () => {
@@ -30,3 +30,13 @@ document.addEventListener("DOMContentLoaded", () => {
     el.innerHTML = openHours;
   });
 });
+
+// Automatially update current year in footer
+const startYear = 2026;
+const currentYear = new Date().getFullYear();
+const yearEl = document.getElementById("copyright-year");
+
+if (yearEl) {
+  yearEl.textContent =
+    currentYear > startYear ? `${startYear}–${currentYear}`: `${startYear}`;
+}

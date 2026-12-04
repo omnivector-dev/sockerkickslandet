@@ -12,3 +12,33 @@
             </div>
             <button class="scroll-btn right">&gt;</button>
         </div>
+
+-------
+
+function renderSodas(items, containerId) {
+    const container = document.getElementById(containerId);
+    if (!container) return;
+
+    container.innerHTML = items.map(soda => {
+        const groupClass = soda.outOfStock ? "product-group out-of-stock" : "product-group";
+        const textClass = soda.tallText ? "product-text tall-text" : "product-text";
+
+        return `
+            <div class="${groupClass}">
+                <div class="product-images">
+                    <img src="${soda.img}" alt="${soda.alt}" onerror="this.src='${soda.fallback}'">
+                </div>
+                <p class="${textClass}">${soda.name}<br>${soda.size}</p>
+            </div>
+        `;
+    }).join("");
+}
+
+    <footer class="recfooter">
+        <h4 class="copyright">© <span class="copyright-year">2026</span> Sockerkickslandet. <br>Alla rättigheter förbehållna.</h4>
+        <span class="version"></span>
+
+        <span class="powered"></span>
+
+        <p class="open-h"></p>
+    </footer>
