@@ -30,7 +30,7 @@ const sodas = {
         {name: "Fanta Exotic", size: "33cl", img: "../images/läsk/fanta-exotic-33cl.png", alt: "Fanta Exotic", fallback: "https://via.placeholder.com/150x250?text=Fanta+Exotic", outOfStock: true},
         {name: "Fanta Exotic Zero", size: "33cl", img: "../images/läsk/fanta-exotic-33cl-zero.png", alt: "Fanta Exotic Zero", fallback: "https://via.placeholder.com/150x250?text=Fanta+Exotic+Zero", hidden: true},
         {name: "Fanta Lemon", size: "33cl", img: "../images/läsk/fanta-lemon-33cl.png", alt: "Fanta Lemon", fallback: "https://via.placeholder.com/150x250?text=Fanta+Lemon", hidden: true},
-        {name: "Fanta Lemon Zero", size: "33cl", img: "../images/läsk/fanta-lemon-33cl-zero.png", alt: "Fanta Lemon Zero", fallback: "https://via.placeholder.com/150x250?text=Fanta+Lemon+Zero", hidden: true},
+        {name: "Fanta Lemon Zero", size: "33cl", img: "../images/läsk/fanta-lemon-33cl-zero.png", alt: "Fanta Lemon Zero", fallback: "https://via.placeholder.com/150x250?text=Fanta+Lemon+Zero"},
         {name: "Fanta Raspberry", size: "33cl", img: "../images/läsk/fanta-raspberry-33cl.png", alt: "Fanta Raspberry", fallback: "https://via.placeholder.com/150x250?text=Fanta+Raspberry"},
         {name: "Fanta Strawberry Kiwi", size: "33cl", img: "../images/läsk/fanta-strawberry-kiwi-33cl.png", alt: "Fanta Strawberry Kiwi", fallback: "https://via.placeholder.com/150x250?text=Fanta+Strawberry+Kiwi"},
 
@@ -38,8 +38,8 @@ const sodas = {
         {name: "Fanta Zero", size: "50cl", img: "../images/läsk/fanta-zero-50cl.png", alt: "Fanta Zero 50cl", fallback: "https://via.placeholder.com/150x250?text=Fanta+Zero+50cl", outOfStock: true},
         {name: "Fanta Exotic", size: "50cl", img: "../images/läsk/fanta-exotic-50cl.png", alt: "Fanta Exotic 50cl", fallback: "https://via.placeholder.com/150x250?text=Fanta+Exotic+50cl", hidden: true},
         {name: "Fanta Lemon", size: "50cl", img: "../images/läsk/fanta-lemon-50cl.png", alt: "Fanta Lemon 50cl", fallback: "https://via.placeholder.com/150x250?text=Fanta+Lemon+50cl", hidden: true},
-        {name: "Fanta Raspberry", size: "50cl", img: "../images/läsk/fanta-raspberry-50cl.png", alt: "Fanta Raspberry 50cl", fallback: "https://via.placeholder.com/150x250?text=Fanta+Raspberry+50cl", hidden: true},
-        {name: "Fanta Chrimson Cherry", size: "50cl", img: "../images/läsk/fanta-chrimson-cherry-50cl.png", alt: "Fanta Chrimson Cherry 50cl", fallback: "https://via.placeholder.com/150x250?text=Fanta+Chrimson+Cherry+50cl"},
+        {name: "Fanta Raspberry", size: "50cl", img: "../images/läsk/fanta-raspberry-50cl.png", alt: "Fanta Raspberry 50cl", fallback: "https://via.placeholder.com/150x250?text=Fanta+Raspberry+50cl",},
+        {name: "Fanta Chrimson Cherry", size: "50cl", img: "../images/läsk/fanta-chrimson-cherry-50cl.png", alt: "Fanta Chrimson Cherry 50cl", fallback: "https://via.placeholder.com/150x250?text=Fanta+Chrimson+Cherry+50cl", hidden: true},
 
         {name: "Fanta", size: "1.5L", img: "../images/läsk/fanta-1.5l.png", alt: "Fanta 1.5L", fallback: "https://via.placeholder.com/150x250?text=Fanta+1.5L", hidden: true},
         {name: "Fanta Zero", size: "1.5L", img: "../images/läsk/fanta-zero-1.5l.png", alt: "Fanta Zero 1.5L", fallback: "https://via.placeholder.com/150x250?text=Fanta+Zero+1.5L", hidden: true},
