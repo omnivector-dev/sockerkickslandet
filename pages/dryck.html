@@ -41,8 +41,27 @@
         <span class="powered"></span>
 
         <p class="open-h"></p>
+
+        <button id="admin-auth-btn" class="admin-auth-btn">Admin</button>
     </footer>
 
+        <div id="admin-modal" class="admin-modal hidden">
+        <div class="admin-modal-card">
+             <h3>Admin-inloggning</h3>
+            <form id="admin-login-form">
+                <input id="admin-email" type="email" placeholder="E-post" required>
+                <input id="admin-password" type="password" placeholder="Lösenord" required>
+                <p id="admin-error" class="admin-error"></p>
+                <div class="admin-modal-actions">
+                    <button type="submit">Logga in</button>
+                    <button type="button" id="admin-cancel-btn">Avbryt</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="../JS/admin.js"></script>
     <script src="../JS/script.js"></script>
     <script src="../JS/optimization.js"></script>
 </body>
