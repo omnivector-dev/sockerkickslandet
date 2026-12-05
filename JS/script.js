@@ -70,7 +70,15 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 });
 
-function showInfo(event) {
-    event.preventDefault();
+async function showInfo(event) {
+    event.preventDefault(); // Block immediate navigation for everyone first
+
+    const { data: { session } } = await db.auth.getSession();
+
+    if (session) {
+        window.location.href = event.currentTarget.href; // Let admin through
+        return;
+    }
+
     alert("Den här sidan är inte färdig än. Vi jobbar på det!");
 }

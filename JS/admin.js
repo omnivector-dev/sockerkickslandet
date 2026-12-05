@@ -7,6 +7,7 @@ let isAdmin = false;
 
 // Add new brand/category keys and row IDs here as you expand pages
 const sectionContainers = {
+  limitedEdition: "limited-edition-row",
   cocaCola: "coca-cola-row",
   pepsi: "pepsi-row",
   fanta: "fanta-row",
