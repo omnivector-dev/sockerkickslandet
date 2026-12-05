@@ -15,6 +15,31 @@ const sectionContainers = {
   // takis: "takis-row"
 };
 
+// Ensure carousel arrows stay bound and visible when rows overflow
+function syncCarouselArrows() {
+  const wrappers = document.querySelectorAll(".carousel-wrapper");
+  wrappers.forEach((wrapper) => {
+    const row = wrapper.querySelector(".image-row");
+    const leftBtn = wrapper.querySelector(".scroll-btn.left");
+    const rightBtn = wrapper.querySelector(".scroll-btn.right");
+    if (!row || !leftBtn || !rightBtn) return;
+
+    if (!wrapper.dataset.arrowsBound) {
+      leftBtn.addEventListener("click", () => {
+        row.scrollBy({ left: -320, behavior: "smooth" });
+      });
+      rightBtn.addEventListener("click", () => {
+        row.scrollBy({ left: 320, behavior: "smooth" });
+      });
+      wrapper.dataset.arrowsBound = "true";
+    }
+
+    const hasOverflow = row.scrollWidth > row.clientWidth + 1;
+    leftBtn.style.display = hasOverflow ? "" : "none";
+    rightBtn.style.display = hasOverflow ? "" : "none";
+  });
+}
+
 // Load all products from Supabase
 async function loadProducts() {
   const { data, error } = await db
@@ -36,6 +61,8 @@ function renderAllSections() {
     const items = allProducts.filter((item) => item.brand === groupKey);
     renderProducts(items, containerId);
   });
+
+  requestAnimationFrame(syncCarouselArrows);
 }
 
 function renderProducts(items, containerId) {
@@ -98,6 +125,7 @@ async function toggleStatus(id, field, newValue) {
   if (item) item[field] = newValue;
   renderAllSections();
 }
+window.toggleStatus = toggleStatus;
 
 // --- Auth & Modal Logic ---
 const authBtn = document.getElementById("admin-auth-btn");
@@ -147,6 +175,8 @@ db.auth.onAuthStateChange((_event, session) => {
   }
   renderAllSections();
 });
+
+window.addEventListener("resize", syncCarouselArrows);
 
 // Start
 loadProducts();
