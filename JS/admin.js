@@ -12,8 +12,8 @@ const sectionContainers = {
   pepsi: "pepsi-row",
   fanta: "fanta-row",
   sprite: "sprite-row",
-  sevenUp: "sevenup-row"
-  // takis: "takis-row"
+  sevenUp: "sevenup-row",
+  takis: "takis-row",
 };
 
 // Ensure carousel arrows stay bound and visible when rows overflow
