@@ -200,7 +200,7 @@ body {
   cursor: default;      /* Removes the hand pointer cursor */
 }
 
-.limited-edition {
+#limited-edition-row {
   margin-bottom: 25px;
 }
 
@@ -210,6 +210,7 @@ body {
   grid-template-columns: repeat(3, 1fr);
   text-align: center;
   gap: 55px;
+  padding-bottom: 25px;
   padding-left: 10px;
   padding-top: 50px;
 
@@ -236,8 +237,9 @@ body {
 }
 
 .dryck-btns {
-  grid-template-columns: repeat(2, 1rf);
-  transform: translateX(-12px);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  transform: translateX(-43px);
+  padding-bottom: 90px;
 }
 
 /* --- CAROUSEL & PRODUCT ROWS --- */
