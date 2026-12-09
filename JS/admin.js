@@ -14,6 +14,8 @@ const sectionContainers = {
   sprite: "sprite-row",
   sevenUp: "sevenup-row",
   takis: "takis-row",
+
+  ramune: "ramune-row",
 };
 
 // Ensure carousel arrows stay bound and visible when rows overflow

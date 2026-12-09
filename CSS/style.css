@@ -235,6 +235,11 @@ body {
   transform: scale(1.1) translateY(4px)
 }
 
+.dryck-btns {
+  grid-template-columns: repeat(2, 1rf);
+  transform: translateX(-12px);
+}
+
 /* --- CAROUSEL & PRODUCT ROWS --- */
 .carousel-wrapper {
   display: flex;
@@ -643,23 +648,32 @@ body {
 
   .h1 {
     text-shadow: #000000 1px 1px 0px, #000000 2px 2px 0px, #000000 3px 3px 0px; 
-  }
-
-  .intro-text {
-    font-size: 16px; 
-    margin: 20px auto;
+    paint-order: stroke fill;
+    opacity: 1;
+    mix-blend-mode: normal;
   }
 
   .btns {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  text-align: center;
-  gap: 40px;
-  padding-left: 0;
-  padding-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    text-align: center;
+    gap: 40px;
+    padding-left: 0;
+    padding-top: 50px;
+    max-width: 300px;
+    margin: 0 auto;
+  }
 
-  max-width: 300px;
-  margin: 0 auto;
+.btns a {
+    -webkit-text-fill-color: var(--main-btn-text);
+    -webkit-text-stroke: 1.5px var(--main-btn-stroke);
+    opacity: 1;
+  }
+
+  .dryck-btns {
+    grid-template-columns: repeat(2, 1fr);
+    transform: translateX(-30px);
+    padding-bottom: 90px;
   }
 
   /* --- UPDATED CAROUSEL SYSTEM --- */
@@ -680,7 +694,7 @@ body {
     padding: 12px;       
     border-radius: 12px; 
     gap: 8px;
-    justify-content: space-between; /* Pushes the image to the top and text to the absolute bottom of the card */
+    justify-content: space-between;
   }
 
   .product-images {
@@ -692,7 +706,7 @@ body {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    height: 48px; /* Force a uniform height so 3-line and 4-line items take up the exact same amount of space! */
+    height: 48px;
   }
 
   .scroll-btn {
@@ -704,47 +718,45 @@ body {
   }
 
   .intro-text {
-     /* --- The Product Box Match --- */
-  background: rgba(0, 0, 0, 0.25); /* The exact semi-transparent dark background */
-  padding: 20px 30px; /* Matching padding, slightly wider on the sides for text */
-  border-radius: 16px; /* Matched corner rounding */
-  border: 1px solid rgba(255, 255, 255, 0.15); /* Matched subtle white border highlight */
-  width: calc(100% -40px);
-  margin: 30px 20px;
-  box-sizing: border-box;
+    font-size: 16px;
+    background: rgba(0, 0, 0, 0.25);
+    padding: 20px 30px;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    width: calc(100% - 40px);
+    margin: 30px 20px;
+    box-sizing: border-box;
   }
 
   .disclaimer {
- /* --- The Product Box Match --- */
-  background: rgba(0, 0, 0, 0.25); /* The exact semi-transparent dark background */
-  padding: 20px 30px; /* Matching padding, slightly wider on the sides for text */
-  border-radius: 16px; /* Matched corner rounding */
-  border: 1px solid rgba(255, 255, 255, 0.15); /* Matched subtle white border highlight */
-  width: calc(100% -40px);
-  margin: 0 20px;
-  box-sizing: border-box;
+    background: rgba(0, 0, 0, 0.25);
+    padding: 20px 30px;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    width: calc(100% - 40px);
+    margin: 0 20px;
+    box-sizing: border-box;
   }
 
-   /* --- MOBILE CSS GRID ADJUSTMENTS FOR KULGLASS --- */
+  /* --- MOBILE CSS GRID ADJUSTMENTS FOR KULGLASS --- */
   .grid-container {
-    /* Changes columns on mobile to fit exactly two cards side-by-side perfectly! */
     grid-template-columns: repeat(2, minmax(140px, 1fr)); 
-    gap: 15px; /* Squeezes the grid rows and columns closer together */
+    gap: 15px;
     padding: 15px;
     justify-items: center;
   }
 
   .copyright {
-  position: absolute;
-  bottom: 12px;        /* Adjust distance from the bottom edge */
-  left: 16px;          /* Adjust distance from the left edge */
-  font-size: 0.75rem;
-  color: var(--text-color, #ffffff); /* Adapts to your theme color, or falls back to white */
-  opacity: 0.6;        /* Gives it a subtle look */
+    position: absolute;
+    bottom: 12px;
+    left: 16px;
+    font-size: 0.75rem;
+    color: var(--text-color, #ffffff);
+    opacity: 0.6;
   }
 
   .open-h {
-  margin-bottom: 50px;
+    margin-bottom: 50px;
   }
 
   .back {

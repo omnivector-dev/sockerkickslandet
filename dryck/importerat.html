@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dryck | Sockerkickslandet</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css?family=Henny+Penny" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Roboto+Mono" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Londrina+Solid" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Michroma" rel="stylesheet">
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="../index.html" class="logo-link">
+            <h1 class="h1">Sockerkickslandet</h1>
+            <h4 class="h4">Godis för den goda smakens skull</h4>
+        </a>
+    </header>
+
+    <div class="back">
+        <a href="../pages/dryck.html">Tillbaka</a>
+    </div>
+
+    <p class="disclaimer">
+        <strong class="utveckling">UNDER UTVECKLING</strong>
+    </p>
+
+    <div class="dryck-info">
+        <h2>Gråmarkerat = Tillfälligt slut. <br> Produkten kommer in snart igen! :D</h2>
+    </div>
+
+    <main>
+        <!-- RAMUNE -->
+        <h2 class="section-title">RAMUNE</h2>
+        <div class="carousel-wrapper">
+            <button class="scroll-btn left">&lt;</button>
+            <div class="image-row" id="ramune-row"></div>
+            <button class="scroll-btn right">&gt;</button>
+        </div>
+    </main>
+
+    <footer class="recfooter">
+        <h4 class="copyright">© 2026 Sockerkickslandet. <br>Alla rättigheter förbehållna.</h4>
+        <span class="version"></span>
+
+        <span class="powered"></span>
+
+        <p class="open-h"></p>
+
+        <button id="admin-auth-btn" class="admin-auth-btn">Admin</button>
+    </footer>
+
+        <div id="admin-modal" class="admin-modal hidden">
+        <div class="admin-modal-card">
+             <h3>Admin-inloggning</h3>
+            <form id="admin-login-form">
+                <input id="admin-email" type="email" placeholder="E-post" required>
+                <input id="admin-password" type="password" placeholder="Lösenord" required>
+                <p id="admin-error" class="admin-error"></p>
+                <div class="admin-modal-actions">
+                    <button type="submit">Logga in</button>
+                    <button type="button" id="admin-cancel-btn">Avbryt</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="../JS/admin.js"></script>
+    <script src="../JS/script.js"></script>
+    <script src="../JS/optimization.js"></script>
+</body>
+</html>
