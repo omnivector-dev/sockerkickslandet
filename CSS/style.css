@@ -648,7 +648,6 @@ body {
 
   .h1 {
     text-shadow: #000000 1px 1px 0px, #000000 2px 2px 0px, #000000 3px 3px 0px; 
-    paint-order: stroke fill;
     opacity: 1;
     mix-blend-mode: normal;
   }
@@ -664,10 +663,25 @@ body {
     margin: 0 auto;
   }
 
-.btns a {
+  .btns a {
+    color: var(--main-btn-text);
     -webkit-text-fill-color: var(--main-btn-text);
-    -webkit-text-stroke: 1.5px var(--main-btn-stroke);
+    -webkit-text-stroke: 0;
     opacity: 1;
+    mix-blend-mode: normal;
+    text-shadow:
+      -1.5px -1.5px 0 #42D7EB,
+       1.5px -1.5px 0 #42D7EB,
+      -1.5px  1.5px 0 #42D7EB,
+       1.5px  1.5px 0 #42D7EB,
+       0px   -1.5px 0 #42D7EB,
+       0px    1.5px 0 #42D7EB,
+      -1.5px  0px   0 #42D7EB,
+       1.5px  0px   0 #42D7EB,
+      #000000 2px 2px 0px,
+      #000000 3px 3px 0px,
+      #000000 4px 4px 0px,
+      #000000 5px 5px 0px;
   }
 
   .dryck-btns {
