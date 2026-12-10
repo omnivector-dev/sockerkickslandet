@@ -1,5 +1,5 @@
 // version & powered by
-const SITE_VERSION = '<strong>v0.5.10</strong>'; // Update this version number as needed
+const SITE_VERSION = '<strong>v0.5.11</strong>'; // Update this version number as needed
 
 // Automatically update every element with the class "version" across the page
 document.addEventListener("DOMContentLoaded", () => {
