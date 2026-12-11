@@ -5,9 +5,13 @@ const db = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 let allProducts = [];
 let isAdmin = false;
 
-// Add new brand/category keys and row IDs here as you expand pages
+// Add new brand/category/tag keys and row IDs here as you expand pages
 const sectionContainers = {
   limitedEdition: "limited-edition-row",
+
+  seasonalSnacks: "seasonal-snacks-row",
+  seasonalDrinks: "seasonal-drinks-row",
+  
   cocaCola: "coca-cola-row",
   pepsi: "pepsi-row",
   fanta: "fanta-row",
@@ -61,7 +65,11 @@ async function loadProducts() {
 
 function renderAllSections() {
   Object.entries(sectionContainers).forEach(([groupKey, containerId]) => {
-    const items = allProducts.filter((item) => item.brand === groupKey);
+    const items = allProducts.filter(
+      (item) =>
+        item.brand === groupKey ||
+        (Array.isArray(item.tags) && item.tags.includes(groupKey))
+    );
     renderProducts(items, containerId);
   });
 
